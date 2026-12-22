@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-allowlist-remove"
+description = "Enables the allowlist_remove command without any pre-configured scope."
+commands.allow = ["allowlist_remove"]
+
+[[permission]]
+identifier = "deny-allowlist-remove"
+description = "Denies the allowlist_remove command without any pre-configured scope."
+commands.deny = ["allowlist_remove"]

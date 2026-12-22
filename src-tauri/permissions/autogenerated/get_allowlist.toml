@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-allowlist"
+description = "Enables the get_allowlist command without any pre-configured scope."
+commands.allow = ["get_allowlist"]
+
+[[permission]]
+identifier = "deny-get-allowlist"
+description = "Denies the get_allowlist command without any pre-configured scope."
+commands.deny = ["get_allowlist"]

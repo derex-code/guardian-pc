@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Guardian PC</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <header class="topbar">
+      <h1>Guardian PC</h1>
+      <span class="badge-readonly" title="La app solo observa: no modifica el sistema ni el firewall">Solo lectura</span>
+      <ul id="sources" class="sources" aria-label="Estado de las fuentes de datos"></ul>
+    </header>
+
+    <div id="banner" class="banner" role="alert" hidden></div>
+
+    <nav id="tabs" class="tabs" role="tablist" aria-label="Secciones"></nav>
+
+    <main id="view" class="view" tabindex="-1"></main>
+  </body>
+</html>

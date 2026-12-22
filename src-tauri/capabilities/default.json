@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permisos minimos de la ventana principal: eventos, notificaciones y 8 comandos propios. Sin fs, shell, http ni opener.",
+  "windows": ["main"],
+  "permissions": [
+    "core:event:default",
+    "notification:default",
+    "allow-get-alerts",
+    "allow-get-events",
+    "allow-get-audit",
+    "allow-get-status",
+    "allow-get-listeners",
+    "allow-get-allowlist",
+    "allow-allowlist-add",
+    "allow-allowlist-remove"
+  ]
+}
